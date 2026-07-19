@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "black";
+  default: true;
+  --color-primary: #1DA1F2;
+  --color-secondary: teal;
+}
